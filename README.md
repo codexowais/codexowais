@@ -1,25 +1,168 @@
-# 🧠 About Me:
-Engineering student obsessed with teaching machines to think — one late-night training run at a time 🤖📊<br><br>I spend most of my time turning "what if a model could do this…" into working systems — from voice emotion recognition to clinical decision-support agents. I like problems where AI meets a domain that actually matters: healthcare, safety, cognition.<br><br>Currently diving deep into:<br><br>🤖 Machine Learning & Deep Learning<br>🧬 AI for Healthcare & Biological Data<br>🗣️ Voice, Emotion & Multimodal AI<br>🧩 Reinforcement Learning & Agentic Systems<br>🧠 LLMs, RAG & AI Memory Architectures<br><br>Right now, I'm exploring persistent memory layers for AI agents and reinforcement learning for clinical decision-making, while continuously chasing the next hackathon that lets me ship something real in 24 hours.<br><br>I enjoy breaking models, retraining them smarter, and learning fast enough to keep up with the pace of ML research 🚀
 
-## 🏆 Featured Builds:
-🩺 **Medical Sepsis Triage RL Environment** — an RL environment built on the MIMIC-III clinical dataset for the Scaler × Meta PyTorch OpenEnv Hackathon, owning the biology/medical domain modeling end-to-end<br>
-🎙️ **Nasha Shield (VoiceAnchor)** — runner-up build featuring voice emotion recognition, a triple-provider AI chain, and a crisis dialogue system for the Indian market<br>
-🧠 **Cortex Memory OS** — a persistent cognitive layer / AI memory system, built at an exclusive OpenAI hackathon (~1,000 developers globally)<br>
-📚 **AI/ML Learning Package Generator** — an LLM-powered app generating structured learning material (notes, mind maps, quizzes, roadmaps) across eight output types<br>
-📝 **NoteForge** — an Ollama-backed AI notetaking app, redesigned with a full brand overhaul
+<div align="center">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkdin.com/owaissuhail70) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/x.com/codexowais) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:owaisop15@gmail.com)
+# OWAIS.
 
-# 🧰 ML/AI Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) ![Anthropic](https://img.shields.io/badge/Anthropic-%23191919.svg?style=for-the-badge&logo=anthropic&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-%23412991.svg?style=for-the-badge&logo=openai&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-%23000000.svg?style=for-the-badge&logo=ollama&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+**AI Systems Builder · Open Source Developer · Curious Human**
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=codexowais&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=codexowais&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=codexowais&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+Building machines that remember, reason and act.
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://owaisbuilds.me)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/owaissuhail70)
+[![X](https://img.shields.io/badge/TWITTER-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/codexowais)
+[![Email](https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:owaisop15@gmail.com)
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=888888&center=true&vCenter=true&width=600&lines=Building+intelligence+beyond+the+chatbox.;Exploring+the+architecture+of+thought.;Local-first.+Open-source.+Always+curious." alt="Typing SVG" />
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=codexowais&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 01 / WHO AM I?
+
+I'm Owais, a 20-year-old Computer Science student and independent developer based in Bangalore, India.
+
+I'm fascinated by intelligence, not just as a computational problem, but as a fundamental question.
+
+How do machines learn? How do they remember? Can they act independently? What separates computation from cognition?
+
+I explore these questions by building things.
+
+My interests sit at the intersection of artificial intelligence, autonomous systems, machine learning, cognitive architectures and open-source software.
+
+I believe the best way to understand technology is to build it, break it, and build it again.
+
+```python
+class Owais:
+    def __init__(self):
+        self.location = "Bangalore, India"
+        self.education = "Computer Applications"
+        self.interests = [
+            "Artificial Intelligence",
+            "Autonomous Agents",
+            "Machine Learning",
+            "Cognitive Architectures",
+            "Open Source"
+        ]
+        self.currently_building = "Agamemnon"
+        self.currently_learning = "How intelligence works"
+        self.status = "Perpetually curious"
+
+    def philosophy(self):
+        return "Build. Break. Understand. Repeat."
+```
+
+---
+
+### 02 / SELECTED BUILDS
+
+| Project | Description | Domain |
+| :--- | :--- | :--- |
+| **Agamemnon (Aga)** | A local-first personal AI assistant accessible across desktop and mobile, without paid inference APIs. | Autonomous AI |
+| **Cortex Memory OS** | A persistent cognitive memory layer exploring long-term memory for AI systems. | AI Memory |
+| **Nasha Shield / VoiceAnchor** | Voice emotion recognition, multi-provider AI orchestration and crisis dialogue. Hackathon runner-up. | Healthcare AI |
+| **Medical Sepsis Triage** | Reinforcement learning environment using MIMIC-III clinical data to explore clinical decision-making. | Reinforcement Learning |
+| **NoteForge** | An AI-powered note-taking application with local LLM integration. | Applied AI |
+| **AI Learning Engine** | An LLM-powered system generating structured notes, quizzes, mind maps and learning roadmaps. | EdTech |
+
+> Not everything I build works. Everything I build teaches me something.
+
+---
+
+### 03 / CURRENTLY EXPLORING
+
+- Local-first AI and private inference
+- Autonomous agents and tool orchestration
+- Persistent memory and cognitive architectures
+- Machine learning infrastructure and MLOps
+- Retrieval-augmented generation
+- Philosophy of intelligence and consciousness
+- Open-source contributions and GSoC 2027 preparation
+
+---
+
+### 04 / TOOLS OF THE TRADE
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Artificial Intelligence & Data**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-111111?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-111111?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-111111?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-111111?style=for-the-badge&logo=openai&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-111111?style=for-the-badge&logo=huggingface&logoColor=white)
+
+**Engineering & Infrastructure**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=white)
+
+---
+
+### 05 / MILESTONES
+
+- Hackathon winner and healthcare AI hackathon runner-up.
+- Selected to participate in an exclusive OpenAI hackathon.
+- University-shortlisted for Smart India Hackathon.
+- Built and released a local-first personal AI assistant.
+- Actively exploring open-source development.
+- Preparing for Google Summer of Code 2027.
+
+---
+
+### 06 / THE NUMBERS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=codexowais&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&title_color=888888&icon_color=888888" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=codexowais&theme=transparent&hide_border=true" />
+
+<img width="65%" src="https://github-readme-activity-graph.vercel.app/graph?username=codexowais&theme=github-compact&hide_border=true&area=true&color=888888&line=888888&point=ffffff" />
+
+<img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=codexowais&theme=transparent&hide_border=true&layout=compact&title_color=888888" />
+
+</div>
+
+---
+
+### 07 / BEYOND THE CODE
+
+When I'm not building software, I'm probably exploring philosophy, reading about consciousness, experimenting with music production, or thinking about something that will inevitably become another GitHub repository.
+
+I'm interested in building technology that matters, working with people who challenge conventional thinking, and understanding things that don't have easy answers.
+
+**Open to:**
+
+- Open-source collaborations
+- AI/ML internships
+- Research-oriented projects
+- Hackathons
+- Interesting conversations
+
+---
+
+<div align="center">
+
+### Stay curious. Build relentlessly.
+
+[owaisbuilds.me](https://owaisbuilds.me)
+
+![Profile Views](https://komarev.com/ghpvc/?username=codexowais&style=flat-square&color=111111&label=VISITORS)
+
+<sub>Built with curiosity, caffeine and questionable sleep schedules.</sub>
+
+</div>
